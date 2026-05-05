@@ -1,0 +1,202 @@
+<?xml version="1.0" ?>
+<robot name="assemblyhw">
+
+<material name="silver">
+  <color rgba="0.700 0.700 0.700 1.000"/>
+</material>
+
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.0 1.11957974998403e-16 0.09697409774432439" rpy="0 0 0"/>
+    <mass value="244.8758857118862"/>
+    <inertia ixx="3.84943" iyy="3.84943" izz="6.04076" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="base1_1_1_1_1_1">
+  <inertial>
+    <origin xyz="4.836169655901825e-11 -1.1598052621142868e-09 0.36113737100942556" rpy="0 0 0"/>
+    <mass value="109.73407398829693"/>
+    <inertia ixx="1.640507" iyy="1.91243" izz="0.919182" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/base1_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/base1_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="hand1_1_1_1_1_1">
+  <inertial>
+    <origin xyz="0.22412617442620827 -1.542064897053271e-10 0.618512177583249" rpy="0 0 0"/>
+    <mass value="85.33729038013279"/>
+    <inertia ixx="3.303521" iyy="3.30036" izz="0.349673" ixy="-0.0" iyz="0.0" ixz="-0.070182"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/hand1_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/hand1_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="hand2_1_1_1_1_1">
+  <inertial>
+    <origin xyz="0.07397533773258097 -6.985018567640951e-07 1.0533341135843848" rpy="0 0 0"/>
+    <mass value="43.03783397775762"/>
+    <inertia ixx="0.747854" iyy="0.856388" izz="0.195139" ixy="-2e-06" iyz="8e-06" ixz="0.089278"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/hand2_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/hand2_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="wrist_v4_1_1_1_1_1">
+  <inertial>
+    <origin xyz="0.04750000000000007 -5.12358253550654e-16 1.4021485306170127" rpy="0 0 0"/>
+    <mass value="4.459088294217798"/>
+    <inertia ixx="0.00659" iyy="0.006394" izz="0.00388" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/wrist_v4_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/wrist_v4_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="finger1_1_1_1_1_1">
+  <inertial>
+    <origin xyz="0.030000000422199746 -5.210647897275848e-16 1.4816666672603451" rpy="0 0 0"/>
+    <mass value="0.0824249815180816"/>
+    <inertia ixx="4.3e-05" iyy="3.6e-05" izz="7e-06" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/finger1_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/finger1_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="finger2_1_1_1_1_1">
+  <inertial>
+    <origin xyz="0.06499999976229105 -4.330927802804796e-16 1.4816666656614261" rpy="0 0 0"/>
+    <mass value="0.08242498760073742"/>
+    <inertia ixx="4.3e-05" iyy="3.6e-05" izz="7e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/finger2_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file:///C:/Users/FAIZ MUBARAK/Downloads/DS Ventures/idk/assemblyhw_description/meshes/finger2_1_1_1_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="fixed_base1_1_1_1_1_1" type="fixed">
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="base1_1_1_1_1_1"/>
+</joint>
+
+<joint name="fixed_hand1_1_1_1_1_1" type="fixed">
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="hand1_1_1_1_1_1"/>
+</joint>
+
+<joint name="fixed_hand2_1_1_1_1_1" type="fixed">
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="hand2_1_1_1_1_1"/>
+</joint>
+
+<joint name="fixed_wrist_v4_1_1_1_1_1" type="fixed">
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="wrist_v4_1_1_1_1_1"/>
+</joint>
+
+<joint name="fixed_finger1_1_1_1_1_1" type="fixed">
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="finger1_1_1_1_1_1"/>
+</joint>
+
+<joint name="fixed_finger2_1_1_1_1_1" type="fixed">
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="finger2_1_1_1_1_1"/>
+</joint>
+
+<gazebo>
+  <plugin name="control" filename="libgazebo_ros_control.so"/>
+</gazebo>
+<gazebo reference="base_link">
+  <material>Gazebo/Silver</material>
+  <mu1>0.2</mu1>
+  <mu2>0.2</mu2>
+  <selfCollide>true</selfCollide>
+  <gravity>true</gravity>
+</gazebo>
+
+</robot>
